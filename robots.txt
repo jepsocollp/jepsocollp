@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jepsocollp.github.io/sitemap.xml
